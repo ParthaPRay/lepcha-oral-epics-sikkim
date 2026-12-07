@@ -321,5 +321,24 @@
   "videoLinkNote": "Direct YouTube video link to be added after uploading the interview.",
   "contextNote": "This Lepcha oral folklore, narrated by Dukda Lepcha (Bongthing), recounts the origin and cultural significance of Aungnok, a small river pond situated in Rey village, East Sikkim. In the Lepcha language, Aungnok means 'Black Water'. According to the narrator, during winter, water flows slowly between large stones, and the surrounding mist and darkness give it a black appearance, from which the name originated. Aungnok has traditionally been regarded as a precious source of water for the inhabitants of Rey. The narrative recalls an occasion when the Raja of Sikkim required a substantial quantity of water for the construction of a house. Seeking guidance from a priest, whom the local people respected and followed, the Raja was advised that Aungnok was a source of pure and abundant water. Subsequently, water from Aungnok was used for the construction. According to local spiritual beliefs, a Goddess resides within Aungnok, protecting both the water source and the village. Consequently, Aungnok is regarded not merely as a natural water resource but also as a sacred blessing for the community. This oral account illustrates the interconnectedness of Lepcha indigenous ecological knowledge, traditional water resources, spiritual beliefs, local place-naming practices and community identity. It also highlights the cultural significance of natural water bodies within the Lepcha worldview and the importance of preserving indigenous environmental narratives through intergenerational transmission. The spiritual beliefs and historical events described are documented as part of the community's oral tradition.",
   "status": "published"
+},
+  {
+  "id": "lepcha-018",
+  "narrator": "Pemday Lepcha (Mun)",
+  "topic": "Sugu Rumfaat - Offering Everything to God",
+  "narrativeType": "traditional religious ritual",
+  "themes": ["ritual", "spirituality", "indigenous knowledge", "thanksgiving", "cultural heritage"],
+  "interviewBy": "Yongmit Lepcha",
+  "location": "Gangtok, Sikkim",
+  "mapLabel": "Gangtok — generalised point",
+  "latitude": 27.3389,
+  "longitude": 88.6065,
+  "coordinatePrecision": "approximate",
+  "locationNote": "This is a generalised Gangtok-area map point, not a precise interview site, ritual location or the narrator's home. Confirm or replace it before publication if the project has a consented location.",
+  "mediaType": "Video interview and ritual documentation",
+  "videoUrl": "",
+  "videoLinkNote": "Direct YouTube video link to be added after uploading the interview.",
+  "contextNote": "This Lepcha traditional religious ritual, documented through the account of Pemday Lepcha (Mun), presents the cultural and spiritual significance of Sugu Rumfaat, meaning offering everything to God. According to the narrator, Sugu Rumfaat is a special thanksgiving ceremony performed exclusively by individuals who possess the spiritual power of a Mun, a traditional Lepcha priest. Through this sacred ritual, the Mun expresses gratitude to God for the protection, safety and well-being of the family. The visual documentation presents several important elements of the ceremony, including an altar decorated with marigold garlands and corn, small handmade leaf packets containing medicinal plants and ritual offerings, home-grown fruits and vegetables, and homemade Chi prepared from rice cultivated by the family. These offerings reflect the close relationship between Lepcha spiritual practices, traditional agriculture, indigenous botanical knowledge and household livelihoods. The ceremony also involves family members collectively tying the offerings to a bamboo pole, demonstrating their participation in the thanksgiving ritual. A traditional ritual drum decorated with flowers forms another significant element of the ceremonial arrangement. Through Sugu Rumfaat, the Mun symbolically offers everything available within the household to God, expressing gratitude for divine protection and the continued welfare of family members. The ritual illustrates the interconnectedness of Lepcha indigenous spirituality, natural resources, agricultural traditions, familial participation and religious responsibilities. It also highlights the important role of the Mun in preserving and transmitting traditional ceremonial knowledge across generations. This documentation contributes to the preservation of Lepcha intangible cultural heritage, indigenous religious practices, ethnobotanical traditions and community-based spiritual knowledge. The spiritual significance and ritual practices described are presented according to the narrator's account and the community's traditional belief system.",
+  "status": "pending"
 }
 ]
